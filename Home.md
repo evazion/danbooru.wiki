@@ -1,1 +1,1 @@
-Welcome to the danbooru wiki!
+Welcome to the devbooru wiki!
